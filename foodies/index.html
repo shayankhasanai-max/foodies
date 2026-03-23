@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foodies Cafe</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+body{background:#faf7f2;color:#333;}
+
+nav{
+ position:fixed;
+ top:0;
+ width:100%;
+ background:#fff;
+ padding:20px 30px; /* increased height */
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ box-shadow:0 2px 15px rgba(0,0,0,0.08);
+ z-index:1000;
+}
+
+nav h1{
+ color:#c47a2c;
+ font-size:32px;
+ font-weight:bold;
+}
+nav .links a{margin-left:20px;text-decoration:none;color:#444;font-size:20px;}
+nav .links a:hover{color:#c47a2c;}
+
+.hero{
+ height:100vh;
+ background:url('https://lh3.googleusercontent.com/gps-cs-s/AHVAwepFw_MnoI7FlhvTX_trdk66gJi6F7XYxA__6tv8DmYEUBJKwWVDMwnSHlVdAmQIuVPhwYIgF49UW8YHZEuOAo-n9DJgi6z62F3yaP1T3oI3MKgR-zojRdaZ_fozV9ItF2arnFFRsw=w408-h306-k-no') center/cover no-repeat;
+ display:flex;align-items:center;justify-content:center;text-align:center;
+}
+.hero-box{
+ background:rgba(0,0,0,0.5);padding:30px;border-radius:20px;color:#fff;
+ backdrop-filter: blur(6px);
+}
+.hero h2{
+ font-size:70px;
+ margin-bottom:15px;
+ font-weight:bold;
+ letter-spacing:1px;
+}
+
+.btn{display:inline-block;padding:10px 18px;margin:6px;background:#c47a2c;color:#fff;border-radius:25px;text-decoration:none;}
+.btn:hover{background:#a96522;}
+
+section{padding:70px 15px;}
+.menu{max-width:1100px;margin:auto;text-align:center;}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;}
+
+.card{
+ background:#fff;border-radius:15px;overflow:hidden;
+ box-shadow:0 8px 20px rgba(0,0,0,0.08);transition:0.3s;
+}
+.card:hover{transform:translateY(-6px);}
+
+.card img{
+ width:100%;
+ height:180px;
+ object-fit:cover;
+ object-position:center;
+ transition:0.3s;
+}
+.card:hover img{transform:scale(1.05);}
+
+.card-content{padding:12px;}
+.price{color:#c47a2c;font-weight:bold;}
+
+.gallery{max-width:1100px;margin:auto;text-align:center;}
+.gallery-grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;
+}
+.gallery img{width:100%;height:200px;object-fit:cover;border-radius:10px;}
+
+.location-box{max-width:900px;margin:auto;text-align:center;}
+.map{
+ margin-top:20px;border-radius:20px;overflow:hidden;
+ box-shadow:0 10px 25px rgba(0,0,0,0.15);
+ border:4px solid #fff;
+}
+.map iframe{width:100%;height:300px;border:0;filter:grayscale(20%) contrast(110%);} 
+
+.contact{text-align:center;}
+
+footer{background:#222;color:#fff;text-align:center;padding:15px;}
+
+.call-btn{
+ position:fixed;bottom:15px;right:15px;background:#c47a2c;color:#fff;
+ padding:14px;border-radius:50%;text-decoration:none;font-size:18px;
+ box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+@media(max-width:768px){
+ nav{flex-direction:column;align-items:flex-start;}
+ .links{margin-top:8px;}
+ .hero h2{font-size:28px;}
+ .hero-box{padding:20px;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>Foodies Cafe</h1>
+  <div class="links">
+    <a href="#menu">Menu</a>
+    <a href="#gallery">specials</a>
+    <a href="#location">Location</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-box">
+    <h2>Foodies Cafe</h2>
+    <p>Fresh Coffee • Cozy Vibes</p>
+    <a href="tel:+91 xxxxxxxxxx" class="btn">Call</a>
+    <a href="#location" class="btn">Directions</a>
+  </div>
+</div>
+
+<section id="menu" class="menu">
+  <h1>Our Menu</h1>
+  <div class="menu-grid">
+ <div class="card">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqbtsP3wClNATCFOV_rMM6I5X-Qq6-kWi4vgK4G2eqQvvlowCTWRSFJE_xpTILUTWWzbf71Q0qXPulKqkWrX0SxZn_3jDjjZ19PZxr1Vkv7TdxZwWkVYsgVc8o0FI4MieNpEktv=w215-h280-p-k-no">
+      <div class="card-content">
+        <h3>Samosa</h3>
+        <p>Chicken samosa</p>
+        <div class="price">₹10</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoY4YZsRNsfoo7f2cLz0hey37kkH8AvzLcU7tHwyW-iQ-NjgzfdbsQ3GWSFLxRVE5bECJrgp0Qj8ltYQopL94Uqna2n1Zg4rboyH-s-sz9UjvRqjLX7KO6LoUW5tlBsHiBH4IdA=w215-h280-p-k-no">
+      <div class="card-content">
+        <h3>Tea</h3>
+        <p>Milk tea</p>
+        <div class="price">₹12</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweq-ZLNLCcjqqz2_53R1yaCmcCRTX8kVGezcZBQNQ4wyNkMv0Nb2RngFa_mrtgatN_izTa7c0aCHxYlmrqaT5ufe3Y870xsZLDZBjIAWaPAjFT9bjMem4l547nGMm38-4wz9vpGCfg=w215-h280-p-k-no">
+      <div class="card-content">
+        <h3>Cutlet</h3>
+        <p>Tasty snack</p>
+        <div class="price">₹10</div>
+      </div>
+    </div>
+<div class="card">
+  <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwer7QWKeRzXQU9tKEmEMLDS4cIoglTM5UTMKq_Qj4fceQ-G2OoR4H-LQhsDOCt-fqCq4nTVzDyxVv6CGLr5-S7rqbI5eCN6ia4Y7PSdfJ-pzSgZwexZ12WXISGt8jiddkzF5dTJd=w215-h280-p-k-no">
+  <div class="card-content">
+    <h3>Malabari Kilikkude</h3>
+    <p>Traditional Malabari Snack</p>
+    <div class="price">₹xx</div>
+  </div>
+</div>
+<div class="card">
+  <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoQ-J7-JKj9kxHGwHlNhmR55aEP_JDTvZCGl2huk0aQtzGR3gQO0r5VGVVTDcxVoLNT5B-RkVxmYQoIwVcBGikng-dlmewEqCJybNVsom1kHTn_50EHrQui7yqjO04jU512dYYM=w215-h280-p-k-no">
+  <div class="card-content">
+    <h3>Grape Mojito</h3>
+    <p>Refreshing drink</p>
+    <div class="price">₹xx</div>
+  </div>
+</div>
+<div class="card">
+  <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepmL91Yu6fDgPssLZdrWryZjanRbKuOmigr6XMbVdUiwVl3mR0R1HFbuu-nnYakSXfzDAcUTozRU3BBtTphVg_zE37NkG1hW5ZPy6UWyJA3qEh5VrvkGR6sOgAn98GMYuH77kGU=w215-h280-p-k-no">
+  <div class="card-content">
+    <h3>Topioca Beef</h3>
+    <p>Tastey dish with topioca and Beef</p>
+    <div class="price">₹xx</div>
+  </div>
+</div>
+<div class="card">
+  <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerl_cIsN1RajlU4SqTbgwu4wH81WnHWiyDta-JvSxeZvpxsPfW0fa8TpjHczTLbIy0UZwJT5lbB0F4KhBAwMw_UAqCCDZypgrwWI4o5hO1HdFxpFB3qkwfQrXSDufeSk9Ty4Bk=w215-h280-p-k-no">
+  <div class="card-content">
+    <h3>Banana fritters and beef</h3>
+    <p>A good tastey combination</p>
+    <div class="price">₹xx</div>
+  </div>
+</div>
+<div class="card">
+  <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqJykXmF1TWrLMjA9RKq0AAMmBt5xjFs6eq7nX3bngu1wYA1Fwj6zb8gZo1vE3TSlyKn--7Z9vajp2CW61bkYu7ZxTGtXhGmE-PqJY5sWVqpLMhZrVy2QltoEAIkV4-bTsRk24=w215-h280-p-k-no">
+  <div class="card-content">
+    <h3>Chicken Macrony</h3>
+    <p>Chicken pasta</p>
+    <div class="price">₹xx</div>
+  </div>
+</div>
+  </div>
+</section>
+
+<section id="gallery" class="gallery">
+  <h2>Our specials</h2>
+  <div class="gallery-grid" id="specials">
+   
+    <div class="gallery-item">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweogPvI0bRzmnNiIE7vd3SpdUlHWuQi67Qji3ldTO7ToWKnOQ1edBb945ywHBNmPIZYujckCZIsrzc44cDFlxLKHAKcTmCBuRvKRs9te-ry8O5rgXW2dd1DSjj7Fetr-C90lDcsnuA=w215-h280-p-k-no">
+      <p>Eggs benedict</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqDTsIgcgNR_yRQrtJ7cFQlsTcqIW9XMXFKma9zKxdPtJ9WaGSB0xpqspORznfkng0kHPRseUe4vdEX80mLzCZFhRXh4tJdrsfqiw49HyJm0HQO4XNuQoDCq8KfVPUrY0_HSIU7=w215-h280-p-k-no">
+      <p>Beef upumave</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqaQwMgrDabay9X7A4m3shpVadBOPex94GSOEYHx0pGG4vvIE2OwZb2zM7A-CDsk2UVnuKBpR9RsIAZATb6sgPlS9_WHj42U2BXtYHFT-QeIjfYXjIFmgwOmZ9rrmHhAVdJLiTu=w215-h280-p-k-no">
+      <p>Special chicke wings</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweo5bJ1UaEHzS1pGXz_JCDTUPwpNFvBvEfBSK4V3-mcnJtDTbLpFIVqwIKABDjjn4LGv8J8yK0rap1zHJlSTojXP0462RTxmN0qdj6Stey4iY-XozOvWTuXHxEGU-lnM9TFI10T6PQ=w215-h280-p-k-no">
+      <p>Egg bhurji</p>
+    </div>
+
+  </div>
+</section>
+
+
+<iframe 
+  id="location"
+  src="https://www.google.com/maps?q=10.9770784,76.1115662&z=16&output=embed"
+  style="width:100%; height:500px; border:0;">
+</iframe>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>+91 xxxxxxxxxx</p>
+  <a href="https://wa.me/91xxxxxxxxxx" class="btn">WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2026 Foodies Cafe</p>
+</footer>
+
+<a href="tel:+91xxxxxxxxxx" class="call-btn">📞</a>
+
+
+</body>
+</html>
